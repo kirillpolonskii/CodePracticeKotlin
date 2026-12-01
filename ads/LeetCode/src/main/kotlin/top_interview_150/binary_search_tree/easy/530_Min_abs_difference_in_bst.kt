@@ -2,21 +2,21 @@ package top_interview_150.binary_search_tree.easy
 
 /**
  * Example:
- * var ti = TreeNode(5)
+ * var ti = TreeNode530(5)
  * var v = ti.`val`
  * Definition for a binary tree node.
- * class TreeNode(var `val`: Int) {
- *     var left: TreeNode? = null
- *     var right: TreeNode? = null
+ * class TreeNode530(var `val`: Int) {
+ *     var left: TreeNode530? = null
+ *     var right: TreeNode530? = null
  * }
  */
-class TreeNode(var `val`: Int) {
-    var left: TreeNode? = null
-    var right: TreeNode? = null
+class TreeNode530(var `val`: Int) {
+    var left: TreeNode530? = null
+    var right: TreeNode530? = null
 }
 class Solution {
     val treeAsList = mutableListOf<Int>()
-    fun getMinimumDifference(root: TreeNode?): Int {
+    fun getMinimumDifference(root: TreeNode530?): Int {
         populateList(root)
         println(treeAsList.joinToString())
         var minDiff = Int.MAX_VALUE
@@ -26,7 +26,7 @@ class Solution {
         return minDiff
     }
 
-    fun populateList(root: TreeNode?) {
+    fun populateList(root: TreeNode530?) {
         if (root != null){
             populateList(root.left)
             treeAsList.add(root.`val`)
@@ -36,10 +36,10 @@ class Solution {
 }
 
 fun main(){
-    val root = TreeNode(1)
+    val root = TreeNode530(1)
     root.left = null
-    root.right = TreeNode(3)
-    root.right!!.left = TreeNode(2)
+    root.right = TreeNode530(3)
+    root.right!!.left = TreeNode530(2)
     println(Solution().getMinimumDifference(
         root
     ))
