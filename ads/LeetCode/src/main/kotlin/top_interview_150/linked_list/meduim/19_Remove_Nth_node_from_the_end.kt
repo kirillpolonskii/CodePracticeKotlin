@@ -2,18 +2,18 @@ package top_interview_150.linked_list.meduim
 
 /**
  * Example:
- * var li = ListNode(5)
+ * var li = ListNode19(5)
  * var v = li.`val`
  * Definition for singly-linked list.
- * class ListNode(var `val`: Int) {
- *     var next: ListNode? = null
+ * class ListNode19(var `val`: Int) {
+ *     var next: ListNode19? = null
  * }
  */
-class ListNode(var `val`: Int) {
-    var next: ListNode? = null
+class ListNode19(var `val`: Int) {
+    var next: ListNode19? = null
 }
 class Solution19 {
-    fun removeNthFromEnd(head: ListNode?, n: Int): ListNode? {
+    fun removeNthFromEnd(head: ListNode19?, n: Int): ListNode19? {
         if (head == null || head.next == null) return null
         if (head.next!!.next == null){
             if (n == 1) {
