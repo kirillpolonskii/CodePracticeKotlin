@@ -10,7 +10,6 @@ class Solution162 {
         var right = nums.size - 1
         var mid = (nums.size - 1) / 2
         while ((nums[mid] <= nums[mid - 1] || nums[mid] <= nums[mid + 1]) && right != left){
-            println("$left  $mid  $right")
             if (nums[mid + 1] > nums[mid]){
                 left = mid + 1
                 mid = (right + left) / 2
@@ -19,7 +18,6 @@ class Solution162 {
                 right = mid - 1
                 mid = (right + left) / 2
             }
-            println("m $left  $mid  $right")
             if (mid == 0){
                 if (nums[mid] > nums[mid + 1]) break
                 else {
@@ -32,7 +30,6 @@ class Solution162 {
                     --mid
                 }
             }
-            println("a $left  $mid  $right")
         }
         return mid
     }
